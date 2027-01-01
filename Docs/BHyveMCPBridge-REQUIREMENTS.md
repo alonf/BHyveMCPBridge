@@ -388,4 +388,3 @@ All priorities are proposed sequencing, not a reduced product scope. Recipes are
 ---
 
 **End of requirements baseline.** The next authorized Specrew feature step is the design workshop, using this document as input. No product repository, live connection, credentials, device operation, public publication or deployment has been created or changed by preparing this document.
-
