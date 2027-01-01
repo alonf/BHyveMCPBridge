@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "mode": "greenfield",
+  "decision": "automatic",
+  "commit_message": "chore(specrew): bootstrap scaffold",
+  "recorded_at": "2027-01-01T13:42:54.0528335Z"
+}
